@@ -14,3 +14,4 @@ chromadb
 pypdf
 sentence-transformers
 litellm==1.78.6
+chromadb

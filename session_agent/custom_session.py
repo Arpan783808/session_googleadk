@@ -3,7 +3,7 @@ import logging
 from typing import Optional, List, Dict, Any
 from uuid import uuid4
 from datetime import datetime
-
+from google.adk.memory import VertexAiMemoryBankService
 # SQLAlchemy Imports
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
